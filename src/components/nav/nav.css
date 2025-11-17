@@ -1,0 +1,39 @@
+nav {
+  background-color: rgba(0, 0, 0, 0.3);
+  width: max-content;
+  display: block;
+  padding: 0.4rem;
+  z-index: 10;
+  position: fixed;
+  left: 50%;
+  top: 0.5rem;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.8rem;
+  border-radius: 3rem;
+  backdrop-filter: blur(15px);
+  transition: var(--transition);
+}
+
+nav a {
+  background-color: transparent;
+  padding: 0.5rem;
+  border-radius: 50%;
+  display: flex;
+  color: #fff;
+  font-size: 1.1rem;
+}
+nav a.active {
+  background-color: #fff;
+  color: var(--purple-dark);
+}
+
+nav.hide {
+  opacity: 0;
+  pointer-events: none;
+}
+
+nav.show {
+  opacity: 1;
+  pointer-events: auto;
+}

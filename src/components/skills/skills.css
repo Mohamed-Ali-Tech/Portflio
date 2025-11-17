@@ -1,0 +1,94 @@
+#skills {
+  width: 100%;
+  padding-bottom: 2rem;
+}
+
+.skills_content {
+  display: grid;
+  grid-template-columns: 35% 55%;
+  gap: 10%;
+}
+
+.skills_cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 20px;
+  color: #fff;
+}
+
+.skills_content img {
+  width: 450px;
+  height: 450px;
+}
+
+.skills_cards .card {
+  border-radius: 25px;
+  width: 90%;
+  height: 220px;
+  margin-bottom: 1.5rem;
+  padding: 1rem 2rem;
+  background-color: var(--purple-deep);
+  transition: var(--transition);
+  box-shadow: 5px 4px 3px rgba(214, 214, 214, 0.05),
+    3px 1px 5px rgba(255, 255, 255, 0.08);
+}
+
+.skills_cards .card h3 {
+  margin-bottom: 0.7rem;
+}
+
+.skills_cards .card small {
+  font-weight: 250;
+}
+
+.skills_cards .card:hover {
+  background-color: #99e6ff;
+  color: #180e77;
+}
+
+@media (max-width: 1173px) {
+  #skills_container {
+    width: 90%;
+  }
+}
+@media (max-width: 1035px) {
+  .skills_content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .skills_content .skills_image {
+    height: 350px;
+    margin: -5rem auto 1rem;
+  }
+}
+@media (max-width: 575px) {
+  .skills_cards .card {
+    height: 260px;
+  }
+}
+@media (max-width: 504px) {
+  .skills_cards .card {
+    height: 280px;
+  }
+}
+
+@media (max-width: 500px) {
+  .skills_cards {
+    grid-template-columns: repeat(1, 1fr);
+    text-align: center;
+  }
+
+  .skills_cards .card {
+    margin: 0.6rem auto;
+    list-style: none;
+    height: 210px;
+  }
+  .skills_cards .card ul {
+    list-style: none;
+  }
+
+  .skills_content img {
+    width: 400px;
+  }
+}

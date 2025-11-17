@@ -1,0 +1,149 @@
+.home_container {
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+}
+
+.home_container .text_content {
+  text-align: center;
+}
+
+.home_container .text_content h3 {
+  opacity: 0.7;
+}
+.home_container .text_content img {
+  width: 400px;
+  animation: float 5s ease-in-out infinite;
+}
+
+.home_img img {
+  width: 31rem;
+  margin-bottom: -4rem;
+}
+
+.icons {
+  font-size: 2.3rem;
+  margin-top: 3rem;
+}
+
+.icons .icon {
+  color: var(--purple-deep);
+  margin-inline: 0.5rem;
+  transition: var(--transition);
+}
+
+.icon:hover {
+  color: #fff;
+}
+@keyframes float {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(8px, 8px);
+  }
+  50% {
+    transform: translate(0, 15px);
+  }
+  75% {
+    transform: translate(-10px, 10px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@media (max-width: 1247px) {
+  .home_container {
+    height: 80vh;
+  }
+  .home_img img {
+    width: 25rem;
+  }
+  .home_container .text_content img {
+    width: 300px;
+  }
+}
+
+@media (max-width: 1079px) {
+  .home_container {
+    height: 75vh;
+  }
+  .home_img img {
+    width: 24rem;
+    margin-bottom: -2rem;
+  }
+}
+
+@media (max-width: 946px) {
+  .home_container h3 {
+    font-size: 16px;
+  }
+  .home_img img {
+    width: 20rem;
+    margin-bottom: -5.5rem;
+  }
+
+  .home_container .text_content img {
+    width: 250px;
+  }
+
+  .buttons .btn {
+    padding: 7px;
+  }
+}
+@media (max-width: 800px) {
+  .home_container {
+    height: 70vh;
+  }
+
+  .home_container {
+    gap: 2rem;
+  }
+
+  .home_img img {
+    width: 15rem;
+    margin-bottom: -9rem;
+  }
+
+  .home_container .text_content img {
+    width: 180px;
+  }
+
+  .home_container h3 {
+    font-size: 12px;
+  }
+
+  .buttons .btn {
+    padding: 4px;
+  }
+}
+@media (max-width: 650px) {
+  .home_container {
+    height: 70vh;
+  }
+
+  .home_container {
+    gap: 2rem;
+  }
+
+  #home {
+    width: 90%;
+  }
+}
+@media (max-width: 500px) {
+  .home_container {
+    flex-direction: column;
+    height: 65vh;
+  }
+
+  .home_img img {
+    width: 15rem;
+    margin-bottom: -0.5rem;
+  }
+  .text_content {
+    margin-top: 5rem;
+  }
+}

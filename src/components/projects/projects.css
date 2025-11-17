@@ -1,0 +1,66 @@
+#projects {
+  background-color: var(--purple-deep);
+  padding-bottom: 2rem;
+}
+
+.top_project {
+  color: #fff;
+}
+
+.top_project h5 {
+  color: var(--purple);
+}
+.projects_cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.projects_cards .project_image {
+  width: 290px;
+  border-radius: 25px;
+  border: 1px solid #120d42;
+}
+
+.projects_cards .card {
+  background-color: #fff;
+  border: 1px solid #120d42;
+  margin: 1rem auto;
+  padding: 1rem;
+  border-radius: 25px;
+  width: 320px;
+  overflow: hidden;
+  color: #000;
+}
+
+.projects_cards .card h2 {
+  margin: 0.7rem 0;
+}
+.projects_cards .card p {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.projects_cards .card .btn_project {
+  background-color: var(--purple-deep);
+  color: #fff;
+  border-radius: 25px;
+  width: 100%;
+  padding: 10px;
+  margin-top: 1rem;
+  text-align: center;
+  display: inline-block;
+  transition: var(--transition);
+}
+
+.projects_cards .card .btn_project:hover {
+  background-color: #38316e;
+  color: #ffffff;
+}
+
+@media (max-width: 1197px) {
+  #projects_container {
+    width: 90%;
+  }
+}

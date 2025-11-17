@@ -1,0 +1,72 @@
+.contact_option {
+  width: 70%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 30% 60%;
+  gap: 10%;
+  color: #fff;
+}
+
+#contact_container {
+  margin-bottom: 2rem;
+}
+
+.contact_messages article {
+  background-color: var(--purple-deep);
+  border: 1px solid transparent;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  border-radius: 25px;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.contact_messages article .icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact_messages article a {
+  color: var(--purple-light);
+}
+
+.contact_messages article:hover {
+  background-color: transparent;
+  border-color: #fff;
+}
+
+.contact_option form input,
+.contact_option form textarea {
+  width: 100%;
+  padding: 1.2rem;
+  border-radius: 25px;
+  background-color: transparent;
+  border: 2px solid var(--purple-deep);
+  resize: none;
+  outline: none;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.contact_option form input::placeholder,
+.contact_option form textarea::placeholder {
+  color: #fff;
+  opacity: 0.7;
+}
+
+.contact_option form button {
+  margin-top: 0;
+}
+
+@media (max-width: 928px) {
+  .contact_option {
+    width: 100%;
+  }
+}
+
+@media (max-width: 666px) {
+  .contact_option {
+    display: flex;
+    flex-direction: column;
+  }
+}
