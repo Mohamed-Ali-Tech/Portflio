@@ -20,7 +20,7 @@
 
 .home_img img {
   width: 31rem;
-  margin-bottom: -4rem;
+  margin-bottom: -2rem;
 }
 
 .icons {
@@ -73,7 +73,7 @@
   }
   .home_img img {
     width: 24rem;
-    margin-bottom: -2rem;
+    margin-bottom: -1rem;
   }
 }
 
@@ -133,17 +133,19 @@
     width: 90%;
   }
 }
+
 @media (max-width: 500px) {
   .home_container {
     flex-direction: column;
-    height: 65vh;
+    height: 100vh;
+    gap: 0;
   }
 
   .home_img img {
-    width: 15rem;
+    width: 10rem;
     margin-bottom: -0.5rem;
   }
   .text_content {
-    margin-top: 5rem;
+    margin-top: 0rem;
   }
 }
