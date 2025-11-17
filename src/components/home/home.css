@@ -136,16 +136,18 @@
 
 @media (max-width: 500px) {
   .home_container {
+    padding-top: 5rem;
     flex-direction: column;
     height: 100vh;
     gap: 0;
   }
 
   .home_img img {
-    width: 10rem;
+    width: 25rem;
     margin-bottom: -0.5rem;
   }
   .text_content {
     margin-top: 0rem;
   }
 }
+
